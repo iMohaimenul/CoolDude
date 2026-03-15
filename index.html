@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COOLDUDE — Dynamic Text</title>
+  <meta name="description" content="A visually stunning dynamic text showcase for COOLDUDE." />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <div class="container">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="glitch-wrapper">
+        <h1 class="glitch" data-text="COOLDUDE">COOLDUDE</h1>
+      </div>
+      <p class="tagline" id="tagline"></p>
+      <div class="scroll-hint">
+        <span>scroll down</span>
+        <div class="arrow-down"></div>
+      </div>
+    </section>
+
+    <!-- Wave Text Section -->
+    <section class="section wave-section" id="wave-section">
+      <h2 class="section-label">Wave Effect</h2>
+      <div class="wave-text" id="wave-text"></div>
+    </section>
+
+    <!-- Neon Section -->
+    <section class="section neon-section" id="neon-section">
+      <h2 class="section-label">Neon Glow</h2>
+      <div class="neon-text">
+        <span class="neon-letter" style="--i:0">C</span>
+        <span class="neon-letter" style="--i:1">O</span>
+        <span class="neon-letter" style="--i:2">O</span>
+        <span class="neon-letter" style="--i:3">L</span>
+        <span class="neon-letter" style="--i:4">D</span>
+        <span class="neon-letter" style="--i:5">U</span>
+        <span class="neon-letter" style="--i:6">D</span>
+        <span class="neon-letter" style="--i:7">E</span>
+      </div>
+    </section>
+
+    <!-- Scramble Section -->
+    <section class="section scramble-section" id="scramble-section">
+      <h2 class="section-label">Text Scramble</h2>
+      <div class="scramble-text" id="scramble-text">COOLDUDE</div>
+    </section>
+
+    <!-- Morph Section -->
+    <section class="section morph-section" id="morph-section">
+      <h2 class="section-label">Morph Text</h2>
+      <div class="morph-wrapper">
+        <span class="morph-text" id="morph1"></span>
+        <span class="morph-text" id="morph2"></span>
+      </div>
+    </section>
+
+    <!-- Bounce Section -->
+    <section class="section bounce-section" id="bounce-section">
+      <h2 class="section-label">Bounce In</h2>
+      <div class="bounce-text" id="bounce-text"></div>
+    </section>
+
+    <!-- Typewriter Section -->
+    <section class="section typewriter-section" id="typewriter-section">
+      <h2 class="section-label">Typewriter</h2>
+      <div class="typewriter" id="typewriter">
+        <span class="tw-text" id="tw-text"></span>
+        <span class="tw-cursor">|</span>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
